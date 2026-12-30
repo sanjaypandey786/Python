@@ -1,0 +1,5 @@
+Your daily workflow from now on
+Whenever you write new Python code:
+git add .
+git commit -m "Day 2: Python variables"
+git push
